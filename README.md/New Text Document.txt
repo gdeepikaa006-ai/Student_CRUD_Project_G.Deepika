@@ -1,0 +1,38 @@
+# 🎓 Student CRUD Management System
+
+### Full Stack Project by **G. Deepika**
+
+A complete Full Stack CRUD (Create, Read, Update, Delete) Web Application built with **React.js**, **Django REST Framework**, and **MySQL**.
+
+---
+
+## 🚀 Tech Stack
+
+| Layer | Technology |
+|-------|-----------|
+| Frontend | React.js |
+| Backend | Django + Django REST Framework |
+| Database | MySQL (XAMPP) |
+| HTTP Client | Axios |
+| Styling | CSS3 (Glassmorphism) |
+
+---
+
+## ✨ Features
+
+- ✅ Add new students
+- ✅ View all students
+- ✅ Edit existing students
+- ✅ Delete students with confirmation
+- ✅ Live search filter
+- ✅ Beautiful premium dashboard UI
+- ✅ Dark/Light mode toggle
+- ✅ Real-time statistics
+- ✅ Responsive design
+- ✅ Modal-based forms
+- ✅ Glass effect cards
+- ✅ Animated gradient background
+
+---
+
+## 📁 Project Structure
